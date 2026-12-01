@@ -16,5 +16,5 @@ PyYAML
 jsonschema
 openapi-spec-validator
 Pillow==13.0.0
-redis==8.1.0
+redis==8.2.0
 python-socketio==5.18.1
